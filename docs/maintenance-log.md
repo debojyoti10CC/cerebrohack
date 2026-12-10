@@ -7,3 +7,4 @@
 - 2026-12-06 00:00: routine check
 - 2026-12-08 02:30: routine check
 - 2026-12-09 00:00: routine check
+- 2026-12-11 00:00: routine check
